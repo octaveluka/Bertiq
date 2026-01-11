@@ -1,0 +1,8 @@
+{
+  "name": "BETIQ - AI Sports Betting Intelligence",
+  "description": "Premium landing page for BETIQ, an advanced AI-powered sports prediction platform featuring multi-engine analysis, real-time data tracking, and elite VIP insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
