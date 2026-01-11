@@ -22,8 +22,8 @@ const Footer: React.FC<{ lang: Language }> = ({ lang }) => {
           <div className="space-y-4">
             <h5 className="font-bold uppercase tracking-widest text-xs text-gold">App</h5>
             <ul className="space-y-2 text-gray-500 text-sm">
-              <li><a href="#" className="hover:text-white transition-colors">{lang === 'fr' ? 'Télécharger' : 'Download'}</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Elite VIP</a></li>
+              <li><a href="/_BETIQ_AI.apk" download className="hover:text-white transition-colors">{lang === 'fr' ? 'Télécharger APK' : 'Download APK'}</a></li>
+              <li><a href="#vip" className="hover:text-white transition-colors">Elite VIP</a></li>
               <li><a href="#" className="hover:text-white transition-colors">{lang === 'fr' ? 'Guide Stratégique' : 'Strategy Guide'}</a></li>
             </ul>
           </div>

@@ -2,7 +2,7 @@
 import React from 'react';
 import { Language } from '../types';
 import { CONTENT } from '../constants';
-import { BrainCircuit, ChevronRight, Zap } from 'lucide-react';
+import { BrainCircuit, ChevronRight, Zap, Download } from 'lucide-react';
 
 const Hero: React.FC<{ lang: Language }> = ({ lang }) => {
   const content = CONTENT[lang];
@@ -33,10 +33,14 @@ const Hero: React.FC<{ lang: Language }> = ({ lang }) => {
                 {content.ctaGetStarted}
                 <ChevronRight size={20} />
               </button>
-              <button className="px-8 py-4 rounded-2xl border border-darkBorder bg-white/5 font-bold text-lg hover:bg-white/10 transition-all flex items-center justify-center gap-2">
-                <BrainCircuit size={20} className="text-gold" />
-                {lang === 'fr' ? 'Voir l\'analyse IA' : 'View AI Analysis'}
-              </button>
+              <a 
+                href="/_BETIQ_AI.apk" 
+                download
+                className="px-8 py-4 rounded-2xl border border-darkBorder bg-white/5 font-bold text-lg hover:bg-white/10 transition-all flex items-center justify-center gap-2"
+              >
+                <Download size={20} className="text-gold" />
+                {lang === 'fr' ? 'Télécharger APK' : 'Download APK'}
+              </a>
             </div>
 
             <div className="flex items-center gap-8 pt-8 border-t border-darkBorder">
@@ -60,7 +64,6 @@ const Hero: React.FC<{ lang: Language }> = ({ lang }) => {
                 alt="App Interface" 
                 className="rounded-[1.5rem] w-full h-auto object-cover"
               />
-              {/* Floating Badge */}
               <div className="absolute -right-8 top-1/4 glass p-4 rounded-2xl shadow-2xl animate-bounce">
                 <div className="flex items-center gap-3">
                   <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
